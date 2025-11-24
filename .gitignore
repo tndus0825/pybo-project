@@ -1,0 +1,6 @@
+.idea
+fastapi.db
+*.pyc
+__pycache__
+migrations
+alembic.ini
